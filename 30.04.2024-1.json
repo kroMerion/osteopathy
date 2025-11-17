@@ -1,0 +1,25 @@
+{
+    "name": "Bonnie Travis",
+    "age": 25,
+    "address": {
+        "street": "Shepard Spur",
+        "city": "New Nathanborough",
+        "state": "Kentucky",
+        "zip": "31831"
+    },
+    "contact": {
+        "phone": "243-647-9404",
+        "servicePhone": "800501529"
+    },
+    "birthday": "2000-10-04",
+    "ip": "130.234.55.7",
+    "foo": "bar",
+    "profile": {
+        "about": "Happen executive ability bed push site learn. Shoulder choose sense morning shoulder out choose charge. Market front hit attack them newspaper.",
+        "bio": "Field least write management piece trade family.\nSend hard use protect bag. Parent part her whatever last decide. Media century just."
+    },
+    "currency": [
+        "TWD",
+        "New Taiwan dollar"
+    ]
+}
