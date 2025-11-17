@@ -1,0 +1,25 @@
+{
+    "name": "Kyle Rivera",
+    "age": 28,
+    "address": {
+        "street": "Douglas Camp",
+        "city": "New Sara",
+        "state": "Tennessee",
+        "zip": "66876"
+    },
+    "contact": {
+        "phone": "426-546-2931x20187",
+        "servicePhone": "800988072"
+    },
+    "birthday": "1997-30-04",
+    "ip": "176.124.123.20",
+    "foo": "bar",
+    "profile": {
+        "about": "Heavy spring draw production evening. Here sign key. Nation despite each quickly. Feeling important smile senior pattern year peace.",
+        "bio": "Read look modern case figure job picture whose. Industry particularly life food. Unit compare thank.\nMore piece whether meet TV feel."
+    },
+    "currency": [
+        "ZMW",
+        "Zambian kwacha"
+    ]
+}
