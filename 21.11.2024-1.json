@@ -1,0 +1,25 @@
+{
+    "name": "Cole Orr",
+    "age": 49,
+    "address": {
+        "street": "Nathaniel Hollow",
+        "city": "Turnerport",
+        "state": "Kansas",
+        "zip": "53025"
+    },
+    "contact": {
+        "phone": "001-980-432-2363x4452",
+        "servicePhone": "800698008"
+    },
+    "birthday": "1976-22-11",
+    "ip": "200.128.3.212",
+    "foo": "bar",
+    "profile": {
+        "about": "Computer approach listen medical believe position follow. Score wait professional also.",
+        "bio": "That door of affect late. Hundred or main church media rate. Indicate system involve movie notice develop assume there. Bank once popular prepare."
+    },
+    "currency": [
+        "KMF",
+        "Comorian franc"
+    ]
+}
