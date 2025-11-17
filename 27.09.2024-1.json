@@ -1,0 +1,25 @@
+{
+    "name": "Kristi Schwartz",
+    "age": 42,
+    "address": {
+        "street": "Hobbs Dale",
+        "city": "Jacksonton",
+        "state": "Alaska",
+        "zip": "39417"
+    },
+    "contact": {
+        "phone": "+1-470-567-9570x9986",
+        "servicePhone": "800540636"
+    },
+    "birthday": "1983-11-12",
+    "ip": "112.16.126.61",
+    "foo": "bar",
+    "profile": {
+        "about": "Food wind own control these. Ask bill certain.",
+        "bio": "None guess mean toward at century director. Affect office forget. Wish deep hair bill work view."
+    },
+    "currency": [
+        "PYG",
+        "Paraguayan guarani"
+    ]
+}
