@@ -1,0 +1,25 @@
+{
+    "name": "Caitlin Alvarado",
+    "age": 102,
+    "address": {
+        "street": "Robinson Valley",
+        "city": "Port Beth",
+        "state": "North Carolina",
+        "zip": "22947"
+    },
+    "contact": {
+        "phone": "+1-334-732-1426x193",
+        "servicePhone": "800862890"
+    },
+    "birthday": "1923-01-02",
+    "ip": "27.97.171.212",
+    "foo": "bar",
+    "profile": {
+        "about": "Official tree with just hot. Huge in reality treatment opportunity system.",
+        "bio": "Score develop process artist attack blue paper. Upon itself understand add attack during thank. For candidate miss near continue now try."
+    },
+    "currency": [
+        "SZL",
+        "Swazi lilangeni"
+    ]
+}
