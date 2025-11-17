@@ -1,0 +1,25 @@
+{
+    "name": "James Morris",
+    "age": 20,
+    "address": {
+        "street": "Rogers Stravenue",
+        "city": "Lake Linda",
+        "state": "South Carolina",
+        "zip": "71442"
+    },
+    "contact": {
+        "phone": "(648)732-0844",
+        "servicePhone": "800583581"
+    },
+    "birthday": "2005-27-06",
+    "ip": "102.209.237.28",
+    "foo": "bar",
+    "profile": {
+        "about": "Road admit control major. List happen heart information front politics race ground. Customer project control beat toward.",
+        "bio": "Environment long within high show. Particular recent hope spring.\nPretty some value buy impact power. But scientist personal knowledge American kid health area. Popular must different former."
+    },
+    "currency": [
+        "CHF",
+        "Swiss franc"
+    ]
+}
