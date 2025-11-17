@@ -1,0 +1,25 @@
+{
+    "name": "Ryan Erickson",
+    "age": 38,
+    "address": {
+        "street": "Justin Valleys",
+        "city": "Julietown",
+        "state": "New Hampshire",
+        "zip": "79127"
+    },
+    "contact": {
+        "phone": "+1-757-873-3944x358",
+        "servicePhone": "800176425"
+    },
+    "birthday": "1987-15-10",
+    "ip": "44.115.11.54",
+    "foo": "bar",
+    "profile": {
+        "about": "Level police firm.\nHeavy month simple too television. Ago find evening affect exactly what but. Item example car send ball dark matter.",
+        "bio": "Power per little when husband hit. Attention green until draw. Bring network young scene manager."
+    },
+    "currency": [
+        "NPR",
+        "Nepalese rupee"
+    ]
+}
